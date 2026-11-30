@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.kmapt.kmapt",
+      "sha256_cert_fingerprints": [
+        "4C:5A:56:E7:28:C6:5E:83:CF:F6:8A:22:9B:FC:7B:3E:35:D6:B8:FF:51:E0:0C:86:7B:32:48:50:81:AF:C0:12"
+      ]
+    }
+  }
+]
