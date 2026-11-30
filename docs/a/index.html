@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>공유받은 단지, 김대리네 아파트에서 보기 | 김대리네 아파트</title>
+<meta name="description" content="실거래가와 시세 흐름, 동네 이야기까지 앱에서 바로 확인해 보세요.">
+<link rel="canonical" href="https://kmapt.com/a/">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/app-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="김대리네 아파트">
+<meta property="og:title" content="공유받은 단지, 김대리네 아파트에서 보기 | 김대리네 아파트">
+<meta property="og:description" content="실거래가와 시세 흐름, 동네 이야기까지 앱에서 바로 확인해 보세요.">
+<meta property="og:url" content="https://kmapt.com/a/">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/assets/landing.css"><meta property="og:image" content="https://kmapt.com/assets/app-icon.png"><meta name="twitter:card" content="summary"><style>.store[hidden]{display:none!important}a.store{text-decoration:none}#openApp{background:var(--accent,#F4C76B);color:#1c1c1c}</style>
+<script src="/assets/analytics.js" data-ga-id="G-GBR0RWDNXZ"></script>
+<link rel="stylesheet" href="/assets/doc.css">
+<script src="/assets/doc.js"></script>
+</head>
+<body>
+
+<main class="landing">
+<section class="hero"><div class="inner">
+<picture><source media="(prefers-color-scheme: dark)" srcset="/assets/app-icon-dark.png"><img class="mark" src="/assets/app-icon.png" width="112" height="112" alt="김대리네 아파트 앱 아이콘"></picture>
+<h1>공유받은 단지,<br>김대리네 아파트에서 보기</h1>
+<p>실거래가와 시세 흐름, 동네 이야기까지 앱에서 바로 확인해 보세요.</p>
+<div class="stores">
+<a class="store" id="openApp" href="#" hidden><span>앱에서 열기</span></a>
+<button type="button" class="store" data-store="appstore"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span>App Store</span></button>
+<button type="button" class="store" data-store="play"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="#00C3FF" d="M3.6 1.8 13.3 12 3.6 22.2c-.4-.2-.6-.6-.6-1.2V3c0-.6.2-1 .6-1.2z"/><path fill="#00F076" d="M3.6 1.8c.3-.2.8-.1 1.300.2L16.9 8.6 13.3 12z"/><path fill="#FF3A44" d="M3.6 22.2c.3.2.8.1 1.300-.2l12-6.600L13.3 12z"/><path fill="#FFD400" d="m16.900 8.600 3.600 2c.7.4.7 1.400 0 1.900l-3.600 2.100L13.300 12z"/></svg><span>Google Play</span></button>
+</div>
+</div></section>
+<dialog id="storeDlg" aria-labelledby="storeMsg"><p id="storeMsg"></p><p class="sub">조금만 기다려 주세요.</p><form method="dialog"><button class="ok">확인</button></form></dialog>
+<script>
+(function () {
+  var C = {"appstore": "", "play": "", "pkg": "com.kmapt.kmapt"};
+  var ua = navigator.userAgent || "";
+  var android = /Android/i.test(ua), ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && "ontouchend" in document);
+  var as = document.querySelector('[data-store="appstore"]'), gp = document.querySelector('[data-store="play"]');
+  if (android) as.hidden = true;
+  if (ios) gp.hidden = true;
+  // 안드로이드: 카톡 안 브라우저 등에서 앱으로 안 넘어갔을 때 직접 열기(앱 없으면 스토어 또는 첫 페이지로)
+  if (android) {
+    var back = C.play || (location.origin + "/");
+    var a = document.getElementById("openApp");
+    a.href = "intent://" + location.host + location.pathname + location.search +
+      "#Intent;scheme=https;package=" + C.pkg + ";S.browser_fallback_url=" + encodeURIComponent(back) + ";end";
+    a.hidden = false;
+  }
+  var MSG = { appstore: "앱스토어 심사 중이에요!", play: "구글 플레이 출시 준비 중이에요!" };
+  var dlg = document.getElementById("storeDlg"), msg = document.getElementById("storeMsg");
+  document.querySelectorAll("button.store").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var k = b.getAttribute("data-store");
+      if (C[k]) { location.href = C[k]; return; }
+      msg.textContent = MSG[k] || "곧 만나요!";
+      if (dlg.showModal) dlg.showModal(); else dlg.setAttribute("open", "");
+    });
+  });
+  dlg.addEventListener("click", function (e) { if (e.target === dlg) dlg.close(); });
+})();
+</script>
+</main>
+<footer class="site-foot"><div class="wrap"><div class="links"><a href="/terms/">이용약관</a><a href="/privacy/">개인정보처리방침</a><a href="/rules/">커뮤니티 이용규칙</a><a href="/support/">문의</a><a href="/account-deletion/">계정 삭제 안내</a><a href="#" id="ga-toggle">방문 통계 수집 거부</a></div><div><a href="https://devomlabs.com" target="_blank" rel="noopener">데봄랩스 (Devom Labs)</a> · 대표 손정민 · 사업자등록번호 535-21-02377<br>경기도 수원시 영통구 광교중앙로248번길 7-3, 3층 304-18호(하동, 우연법전프라자) · 전화 070-8983-9570 · <a href="mailto:contact@devomlabs.com">contact@devomlabs.com</a></div></div></footer>
+</body>
+</html>

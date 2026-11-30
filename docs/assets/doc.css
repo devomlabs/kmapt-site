@@ -1,3 +1,6 @@
+@font-face { font-family: "Pretendard"; font-weight: 400; font-style: normal; font-display: swap; src: url("fonts/pretendard-400.woff2") format("woff2"); }
+@font-face { font-family: "Pretendard"; font-weight: 600; font-style: normal; font-display: swap; src: url("fonts/pretendard-600.woff2") format("woff2"); }
+@font-face { font-family: "Pretendard"; font-weight: 700; font-style: normal; font-display: swap; src: url("fonts/pretendard-700.woff2") format("woff2"); }
 :root {
   --bg: #ffffff;
   --surface: #f7f7f7;
@@ -41,7 +44,7 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--text);
-  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Segoe UI", sans-serif;
+  font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Segoe UI", sans-serif;
   font-size: 16px;
   line-height: 1.75;
   word-break: keep-all;
@@ -57,6 +60,9 @@ a { color: var(--link); text-underline-offset: 3px; }
 .site-nav a { color: var(--text-2); text-decoration: none; }
 .site-nav a:hover { color: var(--text); text-decoration: underline; }
 main { padding-top: 48px; padding-bottom: 56px; }
+/* .wrap의 padding 단축 속성이 main의 위·아래 여백을 0으로 덮어쓰므로 main.wrap으로 명시 */
+main.wrap { padding-top: 48px; padding-bottom: 56px; }
+@media (max-width: 520px) { main.wrap { padding-top: 36px; } }
 h1 { font-size: 26px; line-height: 1.35; margin: 0 0 8px; letter-spacing: -0.02em; text-wrap: balance; }
 h2 { font-size: 18px; line-height: 1.45; margin: 40px 0 8px; letter-spacing: -0.01em; padding-top: 4px; }
 h3 { font-size: 16px; margin: 24px 0 4px; }
