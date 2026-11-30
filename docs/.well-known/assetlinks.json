@@ -7,7 +7,9 @@
       "namespace": "android_app",
       "package_name": "com.kmapt.kmapt",
       "sha256_cert_fingerprints": [
-        "4C:5A:56:E7:28:C6:5E:83:CF:F6:8A:22:9B:FC:7B:3E:35:D6:B8:FF:51:E0:0C:86:7B:32:48:50:81:AF:C0:12"
+        "4C:5A:56:E7:28:C6:5E:83:CF:F6:8A:22:9B:FC:7B:3E:35:D6:B8:FF:51:E0:0C:86:7B:32:48:50:81:AF:C0:12",
+        "C4:20:13:7A:07:BD:A5:86:8D:13:44:FE:06:66:57:01:03:49:C4:C5:31:02:25:19:62:6A:1F:DF:FD:86:3F:E4",
+        "1E:E1:E2:11:8C:E9:9F:7B:78:02:68:BE:73:00:22:72:B2:45:82:0C:FA:F9:C5:80:05:AB:2B:8D:43:5D:98:AC"
       ]
     }
   }
