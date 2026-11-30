@@ -64,7 +64,7 @@
 <tr><td>알림 전송 (알림을 받는 기기)</td><td>기기 푸시 토큰(FCM 토큰)</td><td>알림 수신 시 Google Firebase Cloud Messaging이 기기에 발급. 회사는 토큰이 아닌 "주제(공지, 광고)" 단위로 알림을 보냄</td></tr>
 <tr><td>이용 통계 (자동 생성)</td><td>앱 인스턴스 식별값(앱 설치마다 만들어지는 임의의 값), 앱 버전, 운영체제·기기 모델, 언어 설정, 대략적 접속 지역(IP로 추정한 국가·도시), 서비스 이용 기록(화면·게시글·단지 조회, 글쓰기·좋아요·댓글·설문·검색·관심 단지 등록, 알림 열기, 배너 노출·클릭, 오류)</td><td>앱에 포함된 Google Firebase Analytics가 자동 수집. 회원 정보와 연결하지 않고 검색어·글 내용은 수집하지 않음. 마이페이지 &gt; 약관 및 정책 &gt; 이용 정보 수집에서 끌 수 있음</td></tr>
 <tr><td>웹사이트 방문 통계 (자동 생성)</td><td>방문자 구분용 쿠키 값(_ga, _ga_로 시작), 방문 페이지·유입 경로, 브라우저·기기 종류, 언어, 화면 크기, 대략적 접속 지역, 스크롤·링크 클릭</td><td>https://kmapt.com 접속 시 Google Analytics가 자동 수집. 회원 정보와 연결하지 않으며, 앱 안의 약관·방침 화면에서는 수집하지 않음</td></tr>
-<tr><td>서비스 보호</td><td>접속 일시, IP 주소, 요청 횟수 등 부정 이용 방지용 기록, 앱 버전 정보</td><td>서비스 이용 중 자동 생성. IP 주소는 인증·서버 운영 서비스(Firebase, Supabase)의 접속 기록에 자동으로 남으며, 회사의 서비스 데이터베이스에는 저장하지 않음</td></tr>
+<tr><td>서비스 보호</td><td>접속 일시, IP 주소, 요청 횟수 등 부정 이용 방지용 기록, 앱 버전 정보, 앱·기기 무결성 확인 결과</td><td>서비스 이용 중 자동 생성. IP 주소는 인증·서버 운영 서비스(Firebase, Supabase)의 접속 기록에 자동으로 남으며, 회사의 서비스 데이터베이스에는 저장하지 않음. 앱·기기 무결성 확인 결과는 Google Play Integrity·Apple App Attest가 발급하며, 회사의 서비스 데이터베이스에는 저장하지 않음</td></tr>
 </tbody></table></div>
 <p>공개되는 정보: 닉네임과 작성한 글·댓글(좋아요 수 포함)은 다른 이용자에게 보입니다. 이메일 주소, 관심 단지, 숨김(차단) 목록, 신고 내역은 다른 이용자에게 공개되지 않습니다.</p>
 <p>Google·Apple로 로그인하면 이름(Google은 프로필 사진도)이 인증 서비스(Firebase)에 저장될 수 있지만, 회사 데이터베이스에는 저장하지 않고 화면에 표시하지도 않습니다. 닉네임은 회사가 자동으로 정해 줍니다.</p>
@@ -108,7 +108,7 @@
 <div class="table-scroll"><table>
 <thead><tr><th>수탁자</th><th>위탁 업무</th><th>이전 항목</th><th>이전 국가·시기·방법</th><th>보유·이용 기간</th></tr></thead>
 <tbody>
-<tr><td>Google LLC<br>(Firebase Authentication, Firebase Cloud Messaging, Firebase Analytics, Google Analytics)<br>문의: <a href="https://firebase.google.com/support/privacy/dpo" rel="noopener">firebase.google.com/support/privacy/dpo</a>, googlekrsupport@google.com</td><td>회원 인증·로그인, 알림 전송, 앱 이용 통계 분석, 웹사이트 방문 통계 분석</td><td>이메일, 비밀번호(인증용), 회원 구분 번호, Google·Apple 로그인 시 이름·프로필 사진·대체 이메일, 로그인 기록(접속 IP 등), 기기 푸시 토큰, 제1항의 "이용 통계"·"웹사이트 방문 통계" 항목</td><td>미국(Firebase Authentication은 미국 데이터센터에서 처리), 그 밖의 서비스는 Google 데이터센터 소재 국가 / 서비스 이용 시 수시 / 정보통신망을 통한 전송</td><td>인증·알림 정보는 회원 탈퇴 또는 위탁 계약 종료 시까지, 앱 이용 통계와 웹사이트 방문 통계는 수집일부터 14개월</td></tr>
+<tr><td>Google LLC<br>(Firebase Authentication, Firebase Cloud Messaging, Firebase App Check, Firebase Analytics, Google Analytics)<br>문의: <a href="https://firebase.google.com/support/privacy/dpo" rel="noopener">firebase.google.com/support/privacy/dpo</a>, googlekrsupport@google.com</td><td>회원 인증·로그인, 알림 전송, 앱·기기 무결성 확인, 앱 이용 통계 분석, 웹사이트 방문 통계 분석</td><td>이메일, 비밀번호(인증용), 회원 구분 번호, Google·Apple 로그인 시 이름·프로필 사진·대체 이메일, 로그인 기록(접속 IP 등), 기기 푸시 토큰, 앱·기기 무결성 확인 결과, 제1항의 "이용 통계"·"웹사이트 방문 통계" 항목</td><td>미국(Firebase Authentication은 미국 데이터센터에서 처리), 그 밖의 서비스는 Google 데이터센터 소재 국가 / 서비스 이용 시 수시 / 정보통신망을 통한 전송</td><td>인증·알림·무결성 확인 정보는 회원 탈퇴 또는 위탁 계약 종료 시까지, 앱 이용 통계와 웹사이트 방문 통계는 수집일부터 14개월</td></tr>
 <tr><td>Supabase, Inc.<br>(데이터베이스·서버 기능, 서울 리전 이용)<br>문의: privacy@supabase.com</td><td>서비스 데이터 저장·처리 (게시글, 댓글, 알림 설정 등)</td><td>이메일, 회원 구분 번호, 제1항의 서비스 이용 중 생성 정보, 알림 설정, 이메일 해시값</td><td>대한민국(서울) 리전에 저장. 운영사의 관리 시스템에서 미국·싱가포르 등 해외 접근이 있을 수 있음 / 서비스 이용 시 수시 / 정보통신망을 통한 전송</td><td>회원 탈퇴 또는 위탁 계약 종료 시까지(제3항 기간 적용)</td></tr>
 </tbody></table></div>
 <p>회사는 위 수탁자가 각 업체의 데이터 처리 약관 등 개인정보 보호 조건에 따라 회사의 지시 범위에서만 개인정보를 처리하고 안전성 확보 조치를 유지하도록 정하고 있으며, 수탁자가 이 방침과 동등한 수준으로 이용자의 개인정보를 보호하도록 관리합니다.</p>
