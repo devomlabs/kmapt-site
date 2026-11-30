@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "7875K65S9K.com.kmapt.kmapt"
+        ],
+        "components": [
+          { "/": "/a/*" },
+          { "/": "/p/*" }
+        ]
+      }
+    ]
+  }
+}
