@@ -16,7 +16,7 @@
 <meta property="og:description" content="실거래가와 시세 흐름, 동네 이야기까지 앱에서 바로 확인해 보세요.">
 <meta property="og:url" content="https://kmapt.com/a/">
 <meta name="robots" content="noindex">
-<link rel="stylesheet" href="/assets/landing.css"><meta property="og:image" content="https://kmapt.com/assets/app-icon.png"><meta name="twitter:card" content="summary"><style>.store[hidden]{display:none!important}a.store{text-decoration:none}#openApp{background:var(--accent,#F4C76B);color:#1c1c1c}</style>
+<link rel="stylesheet" href="/assets/landing.css"><meta property="og:image" content="https://kmapt.com/assets/og-share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="김대리네 아파트"><meta name="twitter:card" content="summary_large_image"><style>.store[hidden]{display:none!important}a.store{text-decoration:none}#openApp{background:var(--accent,#F4C76B);color:#1c1c1c}</style>
 <script src="/assets/analytics.js" data-ga-id="G-GBR0RWDNXZ"></script>
 <link rel="stylesheet" href="/assets/doc.css">
 <script src="/assets/doc.js"></script>
@@ -50,6 +50,13 @@
     a.href = "intent://" + location.host + location.pathname + location.search +
       "#Intent;scheme=https;package=" + C.pkg + ";S.browser_fallback_url=" + encodeURIComponent(back) + ";end";
     a.hidden = false;
+  }
+  // [2026-12-03] 아이폰: 카톡 안 브라우저처럼 유니버설 링크가 안 넘어가는 곳에서 앱 주소(kmapt://)로 직접 열기.
+  //   주소 모양은 https 링크와 같게(kmapt://kmapt.com/p/?id=…) — 앱은 경로(/a, /p)만 받음(app_router.dart)
+  if (ios) {
+    var ai = document.getElementById("openApp");
+    ai.href = "kmapt://" + location.host + location.pathname + location.search;
+    ai.hidden = false;
   }
   var MSG = { appstore: "앱스토어 심사 중이에요!", play: "구글 플레이 출시 준비 중이에요!" };
   var dlg = document.getElementById("storeDlg"), msg = document.getElementById("storeMsg");
