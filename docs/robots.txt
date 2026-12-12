@@ -4,3 +4,4 @@ Disallow: /terms/v/
 Disallow: /privacy/v/
 Disallow: /rules/v/
 Sitemap: https://kmapt.com/sitemap.xml
+#DaumWebMasterTool:39e0d08a944d785f6396cd207a9179c7b87fd6e9c1ecc615606cb5e46e90f842:uEwY9d4V/BGPkzpGIDivrQ==
