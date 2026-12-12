@@ -37,7 +37,7 @@
 <dialog id="storeDlg" aria-labelledby="storeMsg"><p id="storeMsg"></p><p class="sub">조금만 기다려 주세요.</p><form method="dialog"><button class="ok">확인</button></form></dialog>
 <script>
 (function () {
-  var C = {"appstore": "", "play": "", "pkg": "com.kmapt.kmapt"};
+  var C = {"appstore": "https://apps.apple.com/kr/app/id6839920583", "play": "https://play.google.com/store/apps/details?id=com.kmapt.kmapt", "pkg": "com.kmapt.kmapt"};
   var ua = navigator.userAgent || "";
   var android = /Android/i.test(ua), ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && "ontouchend" in document);
   var as = document.querySelector('[data-store="appstore"]'), gp = document.querySelector('[data-store="play"]');
